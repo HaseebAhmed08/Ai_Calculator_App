@@ -3,7 +3,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 class GeminiService {
   final _model = GenerativeModel(
     model: 'gemini-2.0-flash',
-    apiKey: 'AIzaSyAa7ECrIaksGKWPspA_myUcCe4nnSPdons', // replace with your key
+    apiKey: '', // replace with your key
   );
 
   Future<String> parseExpression(String command) async {
